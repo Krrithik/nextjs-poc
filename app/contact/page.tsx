@@ -3,8 +3,11 @@ import DateComponent from '../../components/date-component';
 export default function Contact(){
     return(
         <>
-        <DateComponent />
+        <div className='text-center pt-12'>
+            <DateComponent />
         <h1>Contact us</h1>
+        </div>
+        
 
         </>
 
